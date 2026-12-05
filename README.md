@@ -6,7 +6,7 @@ AI engineer building agents, mobile apps & dev tools. Bangalore, open to remote.
 
 **📱 Mobile**: Supercut, a Flutter AI video editor where spoken or typed instructions become edits.
 
-**🛠 Dev tooling**: [tuimessenger](https://github.com/whyyor/tuimessenger), a terminal app for WhatsApp, Telegram, Slack, Instagram & Messenger, plus an agent-facing API.
+**🛠 Dev tooling**: [tuimessenger](https://github.com/whyyor/tuimessenger), a terminal app for WhatsApp, Telegram, Slack, Instagram, Singal & Messenger, plus an agent-facing API.
 
 <img src="./img/stack.svg" alt="tech stack" />
 
